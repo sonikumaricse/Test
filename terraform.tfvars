@@ -3,7 +3,6 @@ private_dns_subscription_id                              = "a8c1e626-e719-45ab-9
 private_dns_resource_group_name                          = "rg-frc-dt-infra-prd-privatedns-01"
 virtual_network_name                                     = "vnet-frc-dt-data-prd-dataplatform-01"
 platform_private_endpoints_subnet_name                   = "subnet-frc-dt-data-prd-dataplatform-application-01"
-// machine_learning_workspace_private_endpoints_subnet_name = "subnet-frc-dt-data-npr-dataplatform-application-02"
 project_name                                             = "dataplatform"
 deployment_type                                          = "azure"
 environment_code                                         = "PPR"
