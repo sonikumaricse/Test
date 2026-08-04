@@ -7,8 +7,7 @@ provider "azurerm" {
   resource_provider_registrations = "none"
 
   subscription_id = var.subscription_id
-  #   use_msi         = false
-
+  storage_use_azuread = true
 }
 
 provider "azurerm" {
